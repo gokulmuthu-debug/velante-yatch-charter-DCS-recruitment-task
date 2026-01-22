@@ -1,0 +1,1087 @@
+@media (min-width: 1281px)
+{
+    nav
+    {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding : 20px 100px;
+        color: white;
+        background-color: rgb(4, 18, 60);
+    }
+    .nav-links
+    {
+        display: flex;
+        flex-direction: row;
+        gap: 80px;
+        list-style-type: none;
+    }
+    .nav-links li a
+    {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        font-size: 1.5rem;
+    }
+    .nav-links li a:hover
+    {
+        text-decoration: underline;
+        opacity: 0.8;
+    }
+    .nav-btn
+    {
+        color: rgb(4, 18, 60);
+        padding: 5px 20px;
+        border-radius: 5px;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        font-size: 1.5rem;
+    }
+    .nav-btn:hover
+    {
+        opacity: 0.8;
+    }
+    .about-hero
+    {
+        height: 75vh;
+        overflow: hidden;
+    }
+    .about-hero-content
+    {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+        color: white;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    }
+    .about-hero-content h1
+    {
+        font-size: 3.5rem;
+        text-align: center;
+    }
+    .story-section
+    {
+        padding: 50px 100px;
+    }
+    .story-section h2
+    {
+        font-size: 2.5rem;
+        margin-bottom: 30px;
+    }
+    .story-container
+    {
+        display: flex;
+        align-items: space-between;
+        position: relative;
+    }
+    .story-text
+    {
+        background-color: rgb(4, 18, 60);
+        color: white;
+        padding: 50px;
+        width: 50%;
+        z-index: 2;
+    }
+    .story-text h3
+    {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        font-weight: normal;
+    }
+    .story-text p
+    {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+        line-height: 1.6;
+    }
+    .story-image
+    {
+        width: 60%;
+        height: 500px;
+        background-size: cover;
+        background-position: center;
+        margin-left: -100px;
+        z-index: 1;
+    }
+    .story-bold
+    {
+        font-weight: bold;
+    }
+    .philosophy-section
+    {
+        padding: 80px 200px;
+        text-align: center;
+        background-color: white;
+    }
+    .philosophy-section p
+    {
+        font-size: 1.8rem;
+        line-height: 1.6;
+        color: #333;
+        margin-bottom: 30px;
+    }
+    .philosophy-logo
+    {
+        font-size: 3rem;
+        color: rgb(4, 18, 60);
+        margin-bottom: 10px;
+    }
+    .philosophy-section h3
+    {
+        font-size: 1.2rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+    .mission-section
+    {
+        padding: 50px 100px;
+    }
+    .mission-container
+    {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+    }
+    .mission-image
+    {
+        flex: 1;          
+        height: 400px;
+        background-size: cover;
+        background-position: center;
+    }
+    .mission-text
+    {
+        flex: 1;
+    }
+    .mission-text h3
+    {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        color: rgb(4, 18, 60);
+    }
+    .mission-text p
+    {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        line-height: 1.6;
+    }
+    .quote-section
+    {
+        padding: 80px 200px;
+        text-align: center;
+        background-color: white;
+    }
+    .quote-section h2
+    {
+        font-size: 2.5rem;
+        color: rgb(4, 18, 60);
+        margin-bottom: 20px;
+        font-weight: normal;
+    }
+    .quote-section p
+    {
+        font-size: 1.2rem;
+        color: rgb(3, 40, 151);
+        font-weight: bold;
+    }
+    .experience-section
+    {
+        padding: 50px 100px;
+    }
+    .experience-container
+    {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+    }
+    .experience-text
+    {
+        width: 50%;
+    }
+    .experience-text h3
+    {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        color: rgb(4, 18, 60);
+    }
+    .experience-text p
+    {
+        font-size: 1.4rem;
+        margin-bottom: 20px;
+        line-height: 1.6;
+    }
+    .experience-image
+    {
+        width: 50%;
+        height: 400px;
+        background-size: cover;
+        background-position: center;
+    }
+    .testimonials-section
+    {
+        padding: 50px 100px;
+        background-color: #f9f9f9;
+    }
+    .testimonials-section h2
+    {
+        font-size: 2.5rem;
+        margin-bottom: 40px;
+    }
+    .testimonials-container
+    {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+    }
+    .testimonial-card
+    {
+        background-color: white;
+        padding: 30px;
+        width: 30%;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .testimonial-card h3
+    {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+        color: rgb(4, 18, 60);
+    }
+    .testimonial-card p
+    {
+        font-size: 1rem;
+        line-height: 1.5;
+        margin-bottom: 20px;
+        color: #555;
+    }
+    .testimonial-card .author
+    {
+        font-weight: bold;
+        color: black;
+    }
+    .testimonials-section button
+    {
+        background-color: white;
+        color: rgb(0, 0, 0);
+        padding: 10px 20px;
+        border-radius: 5px;
+        align-items: center;
+        cursor: pointer;
+        transition: 0.3s;
+        margin-top: 30px;
+        margin-left: 40%;
+        font-weight: bold;
+        font-size: 1rem;
+    }
+    .testimonials-section button:hover
+    {
+        opacity: 0.5;
+    }
+    .cta-banner
+    {
+        background-color: rgb(4, 18, 60);
+        padding: 60px;
+        text-align: center;
+        color: white;
+    }
+    .cta-banner h2
+    {
+        font-size: 2.5rem;
+        margin-bottom: 30px;
+        font-weight: normal;
+    }
+    .cta-banner button
+    {
+        background-color: white;
+        color: rgb(4, 18, 60);
+        padding: 15px 30px;
+        font-size: 1rem;
+        border: none;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .cta-banner button:hover
+    {
+        opacity: 0.5;
+    }
+    .footer 
+    {
+        display: flex;
+        justify-content: space-between;
+        padding: 80px 100px 40px;
+        background-color: #f9f9f9;
+        color: #333;
+        font-family: sans-serif;
+    }
+    .brochure 
+    {
+        flex: 1;
+        max-width: 300px;
+        margin-right: 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .footer-logo 
+    {
+        width: 150px;
+        margin-bottom: 20px;
+        display: block;
+    }
+    .brochure p 
+    {
+        color: #4c4c4c;
+        line-height: 1.5;
+        margin-bottom: 20px;
+        font-size: 1rem;
+    }
+    .brochure a 
+    {
+        color: rgb(4, 18, 60);
+        text-decoration: none;
+        font-size: 1.1rem;
+        font-weight: 500;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+    }
+    .footer-links 
+    {
+        flex: 2;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .footer-links h3 
+    {
+        font-family: "Times New Roman", serif;
+        font-weight: normal;
+        font-size: 1.4rem;
+        margin-bottom: 25px;
+        color: #1a1a1a;
+    }
+    .footer-links a 
+    {
+        display: block;
+        text-decoration: none;
+        color: #555;
+        margin-bottom: 12px;
+        font-size: 0.95rem;
+        transition: color 0.2s;
+    }
+    .footer-links a:hover 
+    {
+        color: rgb(4, 18, 60);
+    }
+    .bottom-footer 
+    {
+        background-color: #f9f9f9;
+        border-top: 1px solid #e5e5e5;
+        padding: 30px 100px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 0.85rem;
+        color: #666;
+    }
+    .popular-destinations, .yacht-types, .Charter-Types, .company 
+    {
+        display: flex;
+        flex-direction: column;
+    }
+}
+@media (min-width: 769px) and (max-width: 1280px)
+{
+    nav
+    {
+        padding: 20px 50px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        color: white;
+        background-color: rgb(4, 18, 60);
+    }
+    .nav-links
+    {
+        gap: 40px;
+        display: flex;
+        flex-direction: row;
+        gap: 80px;
+        list-style-type: none;
+    }
+    .nav-links li a
+    {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        font-size: 1rem;
+    }
+    .nav-links li a:hover
+    {
+        text-decoration: underline;
+        opacity: 0.8;
+    }
+    .nav-btn
+    {
+        color: rgb(4, 18, 60);
+        padding: 10px;
+        border-radius: 5px;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        font-size: 1rem;
+    }
+    .nav-btn:hover
+    {
+        opacity: 0.8;
+    }
+    .about-hero
+    {
+        height: 75vh;
+        overflow: hidden;
+    }
+    .about-hero-content
+    {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+        color: white;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    }
+    .about-hero-content h1
+    {
+        font-size: 3.5rem;
+        text-align: center;
+    }
+    .story-section
+    {
+        padding: 50px 100px;
+    }
+    .story-section h2
+    {
+        font-size: 2.5rem;
+        margin-bottom: 30px;
+    }
+    .story-container
+    {
+        display: flex;
+        align-items: space-between;
+        position: relative;
+    }
+    .story-text
+    {
+        background-color: rgb(4, 18, 60);
+        color: white;
+        padding: 50px;
+        width: 50%;
+        z-index: 2;
+    }
+    .story-text h3
+    {
+        font-size: 1.8rem;
+        margin-bottom: 6px;
+        font-weight: normal;
+    }
+    .story-text p
+    {
+        font-size: 1rem;
+        margin-bottom: 6px;
+        line-height: 1.6;
+    }
+    .story-image
+    {
+        width: 80%;
+        height: 500px;
+        background-size: cover;
+        background-position: center;
+        margin-left: -100px;
+        z-index: 1;
+    }
+    .story-bold
+    {
+        font-weight: bold;
+    }
+    .philosophy-section
+    {
+        padding: 80px 200px;
+        text-align: center;
+        background-color: white;
+    }
+    .philosophy-section p
+    {
+        font-size: 1.2rem;
+        line-height: 1.6;
+        color: #333;
+        margin-bottom: 30px;
+    }
+    .philosophy-logo
+    {
+        font-size: 1.8rem;
+        color: rgb(4, 18, 60);
+        margin-bottom: 10px;
+    }
+    .philosophy-section h3
+    {
+        font-size: 1.2rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+    .mission-section
+    {
+        padding: 50px;
+    }
+    .mission-container
+    {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+    }
+    .mission-image
+    {
+        flex: 1;          
+        height: 300px;
+        background-size: cover;
+        background-position: center;
+    }
+    .mission-text
+    {
+        flex: 1;
+    }
+    .mission-text h3
+    {
+        font-size: 2rem;
+        margin-bottom: 15px;
+        color: rgb(4, 18, 60);
+    }
+    .mission-text p
+    {
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+        line-height: 1.6;
+    }
+    
+    .quote-section
+    {
+        padding: 80px 200px;
+        text-align: center;
+        background-color: white;
+    }
+    .quote-section h2
+    {
+        font-size: 1.5rem;
+        color: rgb(4, 18, 60);
+        margin-bottom: 20px;
+        font-weight: normal;
+    }
+    .quote-section p
+    {
+        font-size: 1rem;
+        color: rgb(3, 40, 151);
+        font-weight: bold;
+    }
+    .experience-section
+    {
+        padding: 50px 100px;
+    }
+    .experience-container
+    {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+    }
+    .experience-text
+    {
+        width: 50%;
+    }
+    .experience-text h3
+    {
+        font-size: 1.8rem;
+        color: rgb(4, 18, 60);
+    }
+    .experience-text p
+    {
+        font-size: 1.4rem;
+        line-height: 1.6;
+    }
+    .experience-image
+    {
+        width: 50%;
+        height: 500px;
+        background-size: cover;
+        background-position: center;
+    }
+    .testimonials-section
+    {
+        padding: 50px 100px;
+        background-color: #f9f9f9;
+    }
+    .testimonials-section h2
+    {
+        font-size: 2rem;
+        margin-bottom: 40px;
+    }
+    .testimonials-container
+    {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+    }
+    .testimonial-card
+    {
+        background-color: white;
+        padding: 20px;
+        width: 40%;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .testimonial-card h3
+    {
+        font-size: 1rem;
+        margin-bottom: 15px;
+        color: rgb(4, 18, 60);
+    }
+    .testimonial-card p
+    {
+        font-size: 1rem;
+        line-height: 1;
+        margin-bottom: 20px;
+        color: #555;
+    }
+    .testimonial-card .author
+    {
+        font-weight: bold;
+        color: black;
+    }
+    .testimonials-section button
+    {
+        background-color: white;
+        color: rgb(0, 0, 0);
+        padding: 10px 20px;
+        border-radius: 5px;
+        align-items: center;
+        cursor: pointer;
+        transition: 0.3s;
+        margin-top: 30px;
+        margin-left: 40%;
+        font-weight: bold;
+        font-size: 1rem;
+    }
+    .testimonials-section button:hover
+    {
+        opacity: 0.5;
+    }
+    .cta-banner
+    {
+        background-color: rgb(4, 18, 60);
+        padding: 60px;
+        text-align: center;
+        color: white;
+    }
+    .cta-banner h2
+    {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+        font-weight: normal;
+    }
+    .cta-banner button
+    {
+        background-color: white;
+        color: rgb(4, 18, 60);
+        padding: 15px 30px;
+        font-size: 1rem;
+        border: none;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .cta-banner button:hover
+    {
+        opacity: 0.9;
+    }
+    .footer 
+    {
+        display: flex;
+        justify-content: space-between;
+        padding: 80px 100px 40px;
+        background-color: #f9f9f9;
+        color: #333;
+        font-family: sans-serif;
+    }
+    .brochure 
+    {
+        flex: 1;
+        max-width: 300px;
+        margin-right: 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .footer-logo 
+    {
+        width: 150px;
+        margin-bottom: 20px;
+        display: block;
+    }
+    .brochure p 
+    {
+        color: #4c4c4c;
+        line-height: 1.5;
+        margin-bottom: 20px;
+        font-size: 1rem;
+    }
+    .brochure a 
+    {
+        color: rgb(4, 18, 60);
+        text-decoration: none;
+        font-size: 1.1rem;
+        font-weight: 500;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+    }
+    .footer-links 
+    {
+        flex: 2;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .footer-links h3 
+    {
+        font-family: "Times New Roman", serif;
+        font-weight: normal;
+        font-size: 1.4rem;
+        margin-bottom: 25px;
+        color: #1a1a1a;
+    }
+    .footer-links a 
+    {
+        display: block;
+        text-decoration: none;
+        color: #555;
+        margin-bottom: 12px;
+        font-size: 0.95rem;
+        transition: color 0.2s;
+    }
+    .footer-links a:hover 
+    {
+        color: rgb(4, 18, 60);
+    }
+    .bottom-footer 
+    {
+        background-color: #f9f9f9;
+        border-top: 1px solid #e5e5e5;
+        padding: 30px 100px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 0.85rem;
+        color: #666;
+    }
+    .popular-destinations, .yacht-types, .Charter-Types, .company 
+    {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px)
+{
+    nav
+    {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px;
+        color: white;
+        background-color: rgb(4, 18, 60);
+        align-items: center;
+        gap: 20px;
+    }
+    .nav-links
+    {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        list-style-type: none;
+        align-items: center;
+        padding: 0;
+    }
+    .nav-links li a
+    {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        font-size: 1rem;
+    }
+    .nav-btn
+    {
+        color: rgb(4, 18, 60);
+        padding: 10px 10px;
+        border-radius: 5px;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    .about-hero
+    {
+        height: 60vh;
+    }
+    .about-hero-content
+    {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 300px;
+        background-size: cover;
+        background-position: center;
+        color: white;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    }
+    .about-hero-content h1
+    {
+        font-size: 2.2rem;
+        padding: 0 15px;
+        line-height: 1.3;
+    }
+    .story-section
+    {
+        background-color: rgb(4, 18, 60);
+        padding: 40px 10px;
+    }
+    .story-section h2
+    {
+        color: white;
+    }
+    .story-container
+    {
+        flex-direction: column-reverse;
+    }
+    .story-text
+    {
+        width: 100%;
+        padding: 30px 10px;
+        z-index: 2;
+        margin-top: -60px;
+        text-align: center;
+        color: white;
+    }
+    .story-text h3
+    {
+        color: white;
+        font-size: 1.8rem;
+    }
+    .story-image
+    {
+        width: 95%;
+        height: 350px;
+        margin-left: 0;
+    }
+    .philosophy-section
+    {
+        padding: 50px 10px;
+        text-align: center;
+    }
+    .philosophy-section p
+    {
+        text-align: center;
+        font-size: 1.3rem;
+        margin-bottom: 20px;
+    }
+    .philosophy-section h3
+    {
+        text-align: center;
+    }
+    .mission-section
+    {
+        padding: 40px 10px;
+    }
+    .mission-container
+    {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .mission-image
+    {
+        width: 100%;
+        height: 300px;
+        flex: none;
+    }
+    .mission-text
+    {
+        width: 100%;
+        text-align: center;
+        flex: none;
+    }
+    .mission-text h3
+    {
+        font-size: 2rem;
+    }
+    .quote-section
+    {
+        padding: 50px 10px;
+    }
+    .quote-section h2
+    {
+        font-size: 1.2rem;
+        line-height: 1.4;
+        text-align: center;
+    }
+    .quote-section p
+    {
+        text-align: center;
+        font-weight: bold;
+        color: rgb(4, 18, 60);
+    }
+    .experience-section
+    {
+        padding: 40px 10px;
+    }
+    .experience-container
+    {
+        flex-direction: column-reverse;
+        gap: 30px;
+    }
+    .experience-image
+    {
+        width: 100%;
+        height: 300px;
+        flex: none;
+    }
+    .experience-text
+    {
+        width: 100%;
+        text-align: center;
+        flex: none;
+    }
+    .experience-text h3
+    {
+        font-size: 2rem;
+    }
+    .testimonials-section
+    {
+        padding: 40px 10px;
+    }
+    .testimonials-section h2
+    {
+        font-size: 2rem;
+        text-align: center;
+    }
+    .testimonials-container
+    {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .testimonial-card
+    {
+        background-color: white;
+        padding: 10px;
+        width: 100%;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .testimonials-section button
+    {
+        background-color: white;
+        color: rgb(0, 0, 0);
+        padding: 10px 20px;
+        border-radius: 5px;
+        align-items: center;
+        cursor: pointer;
+        transition: 0.3s;
+        margin-top: 30px;
+        margin-left: 25%;
+        font-weight: bold;
+        font-size: 1rem;
+    }
+    .testimonials-section button:hover
+    {
+        opacity: 0.5;
+    }
+    .testimonial-section .author
+    {
+        font-weight: bold;
+        color: rgb(4, 18, 60);
+    }
+    .cta-banner
+    {
+        background-color: rgb(4, 18, 60);
+        padding: 60px 20px;
+        align-items: center;
+    }
+    .cta-banner h2
+    {
+        color: white;
+        font-size: 2rem;
+        text-align: center;
+    }
+    .cta-banner button
+    {
+        background-color: white;
+        color: rgb(4, 18, 60);
+        padding: 15px 30px;
+        font-size: 1rem;
+        border: none;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        align-items: center;
+        margin-left: 25%;
+    }
+    .footer
+    {
+        flex-direction: column;
+        padding: 50px 20px;
+        gap: 50px;
+        text-align: center;
+    }
+    .brochure
+    {
+        margin-right: 0;
+        width: 100%;
+        align-items: center;
+    }
+    .footer-logo
+    {
+        margin: 0 auto 20px auto;
+    }
+    .footer-links
+    {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .social-media
+    {
+        justify-content: center;
+    }
+    .bottom-footer
+    {
+        padding: 30px 20px;
+        justify-content: center;
+        text-align: center;
+    }
+    .link-set
+    {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .footer-links a
+    {
+        text-decoration: none;
+        color: rgb(4, 18, 60);
+    }
+}
