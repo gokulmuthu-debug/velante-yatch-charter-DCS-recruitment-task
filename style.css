@@ -1,5 +1,9 @@
 @media (min-width: 1281px)
 {
+    .hamburger
+    {
+        display: none;
+    }
     nav
     {
         display: flex;
@@ -540,6 +544,10 @@
 }
 @media (min-width: 769px) and (max-width: 1280px)
 {
+    .hamburger
+    {
+        display: none;
+    }
     nav
     {
         padding: 20px 50px;
@@ -1106,41 +1114,64 @@
 
 @media (max-width: 768px)
 {
-    nav
+    nav 
     {
-        display: flex;
         flex-direction: column;
-        justify-content: center;
+        align-items: flex-start; 
         padding: 20px;
+        position: relative; 
+    }
+    .hamburger 
+    {
+        display: block;
+        position: absolute;
+        top: 25px;   
+        right: 30px; 
+        font-size: 1.8rem;
+        cursor: pointer;
         color: white;
         background-color: rgb(4, 18, 60);
-        align-items: center;
-        gap: 20px;
+        padding: 5px;
+        border-radius: 5px;
     }
-    .nav-links
+    .nav-links 
+    {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        margin-top: 20px;
+        padding: 20px 0;
+        list-style: none;
+        background-color: rgb(4, 18, 60);
+    }
+    .nav-links.active 
     {
         display: flex;
-        flex-direction: column;
-        gap: 15px;
-        list-style-type: none;
-        align-items: center;
-        padding: 0;
     }
-    .nav-links li a
+    .nav-links li a 
     {
         text-decoration: none;
         color: white;
-        font-weight: bold;
-        font-size: 1rem;
+        font-weight: normal;
+        font-size: 1.2rem;
+        display: block;
+    }
+    .nav-links li a:hover 
+    {
+        color: #FFD700;
     }
     .nav-btn
     {
-        color: rgb(4, 18, 60);
-        padding: 10px 30px;
-        border-radius: 5px;
+        color: white;
+        padding: 10px;
+        background-color: rgb(4, 18, 60);
         border: none;
+        border-radius: 5px;
         font-weight: bold;
-        cursor: pointer;
+        font-size: 1.2rem;
+        margin-top: 20px;
     }
     h1
     {
