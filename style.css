@@ -204,8 +204,8 @@
         align-items: center;
         cursor: pointer;
         transition: 0.3s;
-        margin-top: 30px;
-        margin-left: 40%;
+        margin: 30px auto 0;
+        display: block;
         font-weight: bold;
         font-size: 1rem;
     }
@@ -309,8 +309,8 @@
         align-items: center;
         cursor: pointer;
         transition: 0.3s;
-        margin-top: 30px;
-        margin-left: 40%;
+        margin: 30px auto 0;
+        display: block;
         font-weight: bold;
         font-size: 1rem;
     }
@@ -385,7 +385,8 @@
         color: white;
         padding: 15px;
         border-radius: 5px;
-        margin-left: 40%;
+        margin: 30px auto 0;
+        display: block;
         border: none;
         cursor: pointer;
         transition: 0.3s;
@@ -871,8 +872,8 @@
         padding: 10px 20px;
         border-radius: 5px;
         cursor: pointer;
-        margin-top: 30px;
-        margin-left: 35%;
+        margin: 30px auto 0;
+        display: block;
         font-weight: bold;
         font-size: 1rem;
     }
@@ -953,8 +954,8 @@
         padding: 10px 20px;
         border-radius: 5px;
         cursor: pointer;
-        margin-top: 30px;
-        margin-left: 35%;
+        margin: 30px auto 0;
+        display: block;
         font-weight: bold;
         font-size: 1rem;
     }
@@ -1023,7 +1024,8 @@
         color: white;
         padding: 15px;
         border-radius: 5px;
-        margin-left: 35%;
+        margin: 30px auto 0;
+        display: block;
         border: none;
         cursor: pointer;
     }

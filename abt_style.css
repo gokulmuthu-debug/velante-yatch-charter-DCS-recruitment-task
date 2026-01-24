@@ -277,8 +277,8 @@
         align-items: center;
         cursor: pointer;
         transition: 0.3s;
-        margin-top: 30px;
-        margin-left: 40%;
+        margin: 30px auto 0;
+        display: block;
         font-weight: bold;
         font-size: 1rem;
     }
@@ -310,6 +310,8 @@
         font-weight: bold;
         cursor: pointer;
         transition: 0.3s;
+        margin: 30px auto 0;
+        display: block;
     }
     .cta-banner button:hover
     {
@@ -680,8 +682,8 @@
         align-items: center;
         cursor: pointer;
         transition: 0.3s;
-        margin-top: 30px;
-        margin-left: 40%;
+        margin: 30px auto 0;
+        display: block;
         font-weight: bold;
         font-size: 1rem;
     }
@@ -713,6 +715,8 @@
         font-weight: bold;
         cursor: pointer;
         transition: 0.3s;
+        margin: 30px auto 0;
+        display: block;
     }
     .cta-banner button:hover
     {
