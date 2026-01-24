@@ -1,39 +1,37 @@
-@media (min-width: 1281px)
-{
-    .hamburger
-    {
+@media (min-width: 1281px) {
+    .hamburger {
         display: none;
     }
-    nav
-    {
+
+    nav {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
-        padding : 20px 100px;
+        padding: 20px 100px;
         color: white;
         background-color: rgb(4, 18, 60);
     }
-    .nav-links
-    {
+
+    .nav-links {
         display: flex;
         flex-direction: row;
         gap: 80px;
         list-style-type: none;
     }
-    .nav-links li a
-    {
+
+    .nav-links li a {
         text-decoration: none;
         color: white;
         font-weight: bold;
         font-size: 1.2rem;
     }
-    .nav-links li a:hover
-    {
+
+    .nav-links li a:hover {
         text-decoration: underline;
         opacity: 0.8;
     }
-    .nav-btn
-    {
+
+    .nav-btn {
         color: rgb(4, 18, 60);
         padding: 5px 20px;
         border-radius: 5px;
@@ -43,23 +41,23 @@
         transition: 0.3s;
         font-size: 1.5rem;
     }
-    .nav-btn:hover
-    {
+
+    .nav-btn:hover {
         opacity: 0.8;
     }
-    h1
-    {
+
+    h1 {
         font-size: 3.5rem;
         text-align: center;
     }
-    .hero-content>p
-    {
+
+    .hero-content>p {
         margin-top: 20px;
         font-size: 1.5rem;
         text-align: center;
     }
-    .hero-content a
-    {
+
+    .hero-content a {
         font-size: 1.5rem;
         text-decoration: none;
         color: white;
@@ -70,13 +68,13 @@
         transition: 0.3s;
         margin-bottom: 20px;
     }
-    .hero-content a:hover
-    {
+
+    .hero-content a:hover {
         background-color: white;
         color: black;
     }
-    .hero-content
-    {
+
+    .hero-content {
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -87,13 +85,13 @@
         color: white;
         text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
     }
-    .search-bar
-    {
+
+    .search-bar {
         display: flex;
         align-items: center;
     }
-    .search-form
-    {
+
+    .search-form {
         display: flex;
         flex-direction: row;
         justify-content: center;
@@ -104,14 +102,14 @@
         width: fit-content;
         align-items: center;
     }
-    .search-form input
-    {
+
+    .search-form input {
         border: none;
         outline: none;
         font-size: 1rem;
     }
-    .search-btn
-    {
+
+    .search-btn {
         width: 65px;
         height: 65px;
         border: none;
@@ -122,44 +120,44 @@
         cursor: pointer;
         transition: 0.3s;
     }
-    .search-btn:hover
-    {
+
+    .search-btn:hover {
         opacity: 0.8;
     }
-    .search-container h3
-    {
+
+    .search-container h3 {
         text-align: center;
         font-size: 2rem;
         margin-bottom: 20px;
         padding: 50px;
     }
-    .search-container
-    {
+
+    .search-container {
         display: flex;
         flex-direction: column;
         align-items: center;
     }
-    #destinations
-    {
+
+    #destinations {
         padding: 50px;
         margin-top: 50px;
     }
-    #destinations h2
-    {
+
+    #destinations h2 {
         text-align: center;
         font-size: 2.5rem;
         margin-bottom: 40px;
         margin-top: 40px;
     }
-    .grid-container
-    {
+
+    .grid-container {
         display: grid;
         grid-template-columns: repeat(2, 2fr);
         gap: 30px;
         padding: 20px 40px;
     }
-    .grid-item
-    {
+
+    .grid-item {
         position: relative;
         height: 300px;
         background-size: cover;
@@ -169,25 +167,25 @@
         cursor: pointer;
         transition: transform 0.3s;
     }
-    .grid-item:hover
-    {
+
+    .grid-item:hover {
         transform: scale(1.05);
     }
-    .grid-text
-    {
+
+    .grid-text {
         position: absolute;
         bottom: 20px;
         left: 20px;
+        right: 20px;
         color: white;
         background-color: rgba(0, 0, 0, 0.137);
         padding: 10px 15px;
         border-radius: 5px;
         text-align: center;
-        align-items: center;
         text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
     }
-    .grid-text a
-    {
+
+    .grid-text a {
         text-decoration: none;
         color: white;
         font-weight: bold;
@@ -195,8 +193,8 @@
         border: 1px solid white;
         border-radius: 5px;
     }
-    #destinations button
-    {
+
+    #destinations button {
         background-color: white;
         color: rgb(0, 0, 0);
         padding: 10px 20px;
@@ -209,24 +207,23 @@
         font-weight: bold;
         font-size: 1rem;
     }
-    #destinations button:hover
-    {
+
+    #destinations button:hover {
         opacity: 0.5;
     }
-    #types
-    {
+
+    #types {
         padding: 50px;
         margin-top: 50px;
     }
-    .cards-container 
-    {
-    display: flex;
-    justify-content: space-between;
-    padding: 50px;
+
+    .cards-container {
+        display: flex;
+        justify-content: space-between;
+        padding: 50px;
     }
 
-    .card 
-    {
+    .card {
         position: relative;
         width: 30%;
         height: 400px;
@@ -241,13 +238,11 @@
         background-position: center;
     }
 
-    .card:hover
-    {
+    .card:hover {
         transform: scale(1.05);
     }
 
-    .card-content 
-    {
+    .card-content {
         position: absolute;
         bottom: 20px;
         left: 20px;
@@ -261,20 +256,17 @@
         transition: background-color 0.3s ease;
     }
 
-    .card:hover .card-content 
-    {
+    .card:hover .card-content {
         background-color: rgba(0, 0, 0, 0.85);
     }
 
-    .card-content h3 
-    {
+    .card-content h3 {
         margin-top: 0;
         margin-bottom: 10px;
         font-size: 1.5rem;
     }
 
-    .card-content a 
-    {
+    .card-content a {
         color: #FFD700;
         text-decoration: none;
         font-weight: bold;
@@ -282,26 +274,25 @@
         padding: 10px 15px;
         border-radius: 5px;
     }
-     .card-image
 
-    {
+    .card-image {
         padding: 0;
         width: 100%;
         height: 100%;
         background-size: cover;
         background-position: center;
     }
-    #types>p
-    {
+
+    #types>p {
         text-align: center;
         font-size: 150%;
     }
-    #types>h2
-    {
+
+    #types>h2 {
         font-size: 2.5rem;
     }
-    #types>button
-    {
+
+    #types>button {
         background-color: white;
         color: rgb(0, 0, 0);
         padding: 10px 20px;
@@ -314,31 +305,31 @@
         font-weight: bold;
         font-size: 1rem;
     }
-    #types>button:hover
-    {
+
+    #types>button:hover {
         opacity: 0.5;
     }
-    .info-section
-    {
+
+    .info-section {
         padding: 50px;
         background-color: rgb(4, 18, 60);
         display: flex;
         justify-content: space-between;
     }
-    .info-section h2
-    {
+
+    .info-section h2 {
         font-size: 400%;
         color: white;
     }
-    .info-section li
-    {
+
+    .info-section li {
         color: white;
         font-size: 180%;
         padding: 10px;
         list-style-type: none;
     }
-    .circle-icon
-    {
+
+    .circle-icon {
         display: inline-flex;
         width: 30px;
         height: 30px;
@@ -350,8 +341,8 @@
         margin-right: 15px;
         font-size: 0.9rem;
     }
-    .info-link
-    {
+
+    .info-link {
         background-color: rgb(4, 18, 60);
         color: white;
         border-color: white;
@@ -364,22 +355,22 @@
         font-weight: bold;
         font-size: 1rem;
     }
-    .info-image
-    {
+
+    .info-image {
         width: 50%;
         min-height: 400px;
         background-size: cover;
-        background-position: center; 
+        background-position: center;
     }
-    .create-holidays>h2
-    {
+
+    .create-holidays>h2 {
         text-align: center;
         margin-top: 50px;
         font-size: 2.5rem;
         font-weight: normal;
     }
-    .create-holidays>button
-    {
+
+    .create-holidays>button {
         font-size: 1rem;
         background-color: rgb(4, 18, 60);
         color: white;
@@ -391,47 +382,47 @@
         cursor: pointer;
         transition: 0.3s;
     }
-    .create-holidays>button:hover
-    {
+
+    .create-holidays>button:hover {
         opacity: 0.5;
     }
-    .subscribe
-    {
+
+    .subscribe {
         margin-top: 30px;
         padding: 50px;
         display: flex;
         justify-content: space-between;
-        background-color:rgb(4, 18, 60);
+        background-color: rgb(4, 18, 60);
         color: white;
         align-items: center;
     }
-    .subscribe h2
-    {
+
+    .subscribe h2 {
         font-size: 2.5rem;
         font-weight: normal;
     }
-    .subscribe p
-    {
+
+    .subscribe p {
         font-size: 1rem;
     }
-    .subscribe form
-    {
+
+    .subscribe form {
         flex: 1;
         max-width: 600px;
         display: flex;
         gap: 10px;
     }
-    .subscribe input
-    {
-        flex: 1;             
-        padding: 15px 20px;  
-        font-size: 1rem;     
+
+    .subscribe input {
+        flex: 1;
+        padding: 15px 20px;
+        font-size: 1rem;
         border: none;
-        border-radius: 5px;  
+        border-radius: 5px;
         outline: none;
     }
-    .subscribe button
-    {
+
+    .subscribe button {
         padding: 15px 30px;
         font-size: 1rem;
         font-weight: bold;
@@ -442,13 +433,13 @@
         cursor: pointer;
         transition: 0.3s;
     }
-    .subscribe button
-    {
+
+    .subscribe button {
         background-color: #f0f0f0;
         transform: scale(1.05);
     }
-    .footer 
-    {
+
+    .footer {
         display: flex;
         justify-content: space-between;
         padding: 80px 100px 40px;
@@ -457,8 +448,7 @@
         font-family: sans-serif;
     }
 
-    .brochure 
-    {
+    .brochure {
         flex: 1;
         max-width: 300px;
         margin-right: 50px;
@@ -467,23 +457,20 @@
         align-items: flex-start;
     }
 
-    .footer-logo 
-    {
+    .footer-logo {
         width: 150px;
         margin-bottom: 20px;
         display: block;
     }
 
-    .brochure p 
-    {
+    .brochure p {
         color: #4c4c4c;
         line-height: 1.5;
         margin-bottom: 20px;
         font-size: 1rem;
     }
 
-    .brochure a 
-    {
+    .brochure a {
         color: rgb(4, 18, 60);
         text-decoration: none;
         font-size: 1.1rem;
@@ -493,16 +480,14 @@
         gap: 5px;
     }
 
-    .footer-links 
-    {
+    .footer-links {
         flex: 2;
         display: flex;
         justify-content: space-between;
         gap: 20px;
     }
 
-    .footer-links h3 
-    {
+    .footer-links h3 {
         font-family: "Times New Roman", serif;
         font-weight: normal;
         font-size: 1.4rem;
@@ -510,8 +495,7 @@
         color: #1a1a1a;
     }
 
-    .footer-links a 
-    {
+    .footer-links a {
         display: block;
         text-decoration: none;
         color: #555;
@@ -520,13 +504,11 @@
         transition: color 0.2s;
     }
 
-    .footer-links a:hover 
-    {
+    .footer-links a:hover {
         color: rgb(4, 18, 60);
     }
 
-    .bottom-footer 
-    {
+    .bottom-footer {
         background-color: #f9f9f9;
         border-top: 1px solid #e5e5e5;
         padding: 30px 100px;
@@ -537,71 +519,72 @@
         color: #666;
     }
 
-    .popular-destinations, .yacht-types, .Charter-Types, .company 
-    {
+    .popular-destinations,
+    .yacht-types,
+    .Charter-Types,
+    .company {
         display: flex;
         flex-direction: column;
     }
 }
-@media (min-width: 769px) and (max-width: 1280px)
-{
-    .hamburger
-    {
+
+@media (min-width: 769px) and (max-width: 1280px) {
+    .hamburger {
         display: none;
     }
-    nav
-    {
+
+    nav {
         padding: 20px 50px;
         align-items: center;
     }
-    .nav-links
-    {
+
+    .nav-links {
         gap: 30px;
     }
-    .nav-links li a
-    {
+
+    .nav-links li a {
         font-size: 1rem;
     }
-    .hero-content
-    {
+
+    .hero-content {
         height: 350px;
     }
-    .hero-content h1
-    {
+
+    .hero-content h1 {
         font-size: 2.5rem;
     }
-    .search-form
-    {
+
+    .search-form {
         flex-wrap: wrap;
         gap: 15px;
         padding: 20px;
     }
-    .grid-container
-    {
+
+    .grid-container {
         grid-template-columns: repeat(2, 1fr);
         padding: 10px 20px;
         gap: 20px;
     }
-    .card
-    {
+
+    .card {
         width: 32%;
         height: 350px;
     }
-    .info-section
-    {
+
+    .info-section {
         padding: 30px;
         gap: 20px;
     }
-    .info-section h2
-    {
+
+    .info-section h2 {
         font-size: 2.5rem;
     }
-    .info-section li
-    {
+
+    .info-section li {
         font-size: 1.2rem;
     }
-    .footer 
-    {
+
+    .footer {
         display: flex;
         justify-content: space-between;
         padding: 80px 100px 40px;
@@ -610,8 +593,7 @@
         font-family: sans-serif;
     }
 
-    .brochure 
-    {
+    .brochure {
         flex: 1;
         max-width: 300px;
         margin-right: 50px;
@@ -620,23 +602,20 @@
         align-items: flex-start;
     }
 
-    .footer-logo 
-    {
+    .footer-logo {
         width: 150px;
         margin-bottom: 20px;
         display: block;
     }
 
-    .brochure p 
-    {
+    .brochure p {
         color: #4c4c4c;
         line-height: 1.5;
         margin-bottom: 20px;
         font-size: 1rem;
     }
 
-    .brochure a 
-    {
+    .brochure a {
         color: rgb(4, 18, 60);
         text-decoration: none;
         font-size: 1.1rem;
@@ -646,16 +625,14 @@
         gap: 5px;
     }
 
-    .footer-links 
-    {
+    .footer-links {
         flex: 2;
         display: flex;
         justify-content: space-between;
         gap: 20px;
     }
 
-    .footer-links h3 
-    {
+    .footer-links h3 {
         font-family: "Times New Roman", serif;
         font-weight: normal;
         font-size: 1.4rem;
@@ -663,8 +640,7 @@
         color: #1a1a1a;
     }
 
-    .footer-links a 
-    {
+    .footer-links a {
         display: block;
         text-decoration: none;
         color: #555;
@@ -673,13 +649,11 @@
         transition: color 0.2s;
     }
 
-    .footer-links a:hover 
-    {
+    .footer-links a:hover {
         color: rgb(4, 18, 60);
     }
 
-    .bottom-footer 
-    {
+    .bottom-footer {
         background-color: #f9f9f9;
         border-top: 1px solid #e5e5e5;
         padding: 30px 100px;
@@ -690,16 +664,17 @@
         color: #666;
     }
 
-    .popular-destinations, .yacht-types, .Charter-Types, .company 
-    {
+    .popular-destinations,
+    .yacht-types,
+    .Charter-Types,
+    .company {
         display: flex;
         flex-direction: column;
     }
 }
-@media (min-width: 769px) and (max-width: 1280px)
-{
-    nav
-    {
+
+@media (min-width: 769px) and (max-width: 1280px) {
+    nav {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
@@ -708,22 +683,22 @@
         background-color: rgb(4, 18, 60);
         align-items: center;
     }
-    .nav-links
-    {
+
+    .nav-links {
         display: flex;
         flex-direction: row;
         gap: 30px;
         list-style-type: none;
     }
-    .nav-links li a
-    {
+
+    .nav-links li a {
         text-decoration: none;
         color: white;
         font-weight: bold;
         font-size: 0.9rem;
     }
-    .nav-btn
-    {
+
+    .nav-btn {
         color: rgb(4, 18, 60);
         padding: 10px 15px;
         border-radius: 5px;
@@ -732,19 +707,19 @@
         cursor: pointer;
         transition: 0.3s;
     }
-    h1
-    {
+
+    h1 {
         font-size: 2.5rem;
         text-align: center;
     }
-    .hero-content>p
-    {
+
+    .hero-content>p {
         margin-top: 15px;
         font-size: 1.2rem;
         text-align: center;
     }
-    .hero-content a
-    {
+
+    .hero-content a {
         font-size: 1.2rem;
         text-decoration: none;
         color: white;
@@ -754,8 +729,8 @@
         font-weight: bold;
         margin-bottom: 20px;
     }
-    .hero-content
-    {
+
+    .hero-content {
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -766,13 +741,13 @@
         color: white;
         text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
     }
-    .search-bar
-    {
+
+    .search-bar {
         display: flex;
         align-items: center;
     }
-    .search-form
-    {
+
+    .search-form {
         display: flex;
         flex-direction: row;
         justify-content: center;
@@ -784,15 +759,15 @@
         align-items: center;
         flex-wrap: wrap;
     }
-    .search-form input
-    {
+
+    .search-form input {
         border: none;
         outline: none;
         font-size: 0.9rem;
         width: 100px;
     }
-    .search-btn
-    {
+
+    .search-btn {
         width: 50px;
         height: 50px;
         border: none;
@@ -802,40 +777,40 @@
         font-size: 1.2rem;
         cursor: pointer;
     }
-    .search-container h3
-    {
+
+    .search-container h3 {
         text-align: center;
         font-size: 1.8rem;
         margin-bottom: 15px;
         padding: 30px;
     }
-    .search-container
-    {
+
+    .search-container {
         display: flex;
         flex-direction: column;
         align-items: center;
     }
-    #destinations
-    {
+
+    #destinations {
         padding: 30px;
         margin-top: 30px;
     }
-    #destinations h2
-    {
+
+    #destinations h2 {
         text-align: center;
         font-size: 2rem;
         margin-bottom: 30px;
         margin-top: 30px;
     }
-    .grid-container
-    {
+
+    .grid-container {
         display: grid;
         grid-template-columns: repeat(2, 2fr);
         gap: 20px;
         padding: 10px 20px;
     }
-    .grid-item
-    {
+
+    .grid-item {
         position: relative;
         height: 250px;
         background-size: cover;
@@ -844,19 +819,20 @@
         overflow: hidden;
         cursor: pointer;
     }
-    .grid-text
-    {
+
+    .grid-text {
         position: absolute;
         bottom: 15px;
         left: 15px;
+        right: 15px;
         color: white;
         background-color: rgba(0, 0, 0, 0.137);
         padding: 10px;
         border-radius: 5px;
         text-align: center;
     }
-    .grid-text a
-    {
+
+    .grid-text a {
         text-decoration: none;
         color: white;
         font-weight: bold;
@@ -865,8 +841,8 @@
         border-radius: 5px;
         font-size: 0.9rem;
     }
-    #destinations button
-    {
+
+    #destinations button {
         background-color: white;
         color: rgb(0, 0, 0);
         padding: 10px 20px;
@@ -877,20 +853,20 @@
         font-weight: bold;
         font-size: 1rem;
     }
-    #types
-    {
+
+    #types {
         padding: 30px;
         margin-top: 30px;
     }
-    .cards-container
-    {
+
+    .cards-container {
         display: flex;
         justify-content: space-between;
         padding: 20px;
         gap: 15px;
     }
-    .card
-    {
+
+    .card {
         position: relative;
         width: 32%;
         height: 350px;
@@ -902,8 +878,8 @@
         background-size: cover;
         background-position: center;
     }
-    .card-content
-    {
+
+    .card-content {
         position: absolute;
         bottom: 15px;
         left: 15px;
@@ -914,14 +890,14 @@
         border-radius: 5px;
         text-align: center;
     }
-    .card-content h3
-    {
+
+    .card-content h3 {
         margin-top: 0;
         margin-bottom: 8px;
         font-size: 1.3rem;
     }
-    .card-content a
-    {
+
+    .card-content a {
         color: #FFD700;
         text-decoration: none;
         font-weight: bold;
@@ -930,25 +906,25 @@
         border-radius: 5px;
         font-size: 0.9rem;
     }
-    .card-image
-    {
+
+    .card-image {
         padding: 0;
         width: 100%;
         height: 100%;
         background-size: cover;
         background-position: center;
     }
-    #types>p
-    {
+
+    #types>p {
         text-align: center;
         font-size: 130%;
     }
-    #types>h2
-    {
+
+    #types>h2 {
         font-size: 2rem;
     }
-    #types>button
-    {
+
+    #types>button {
         background-color: white;
         color: rgb(0, 0, 0);
         padding: 10px 20px;
@@ -959,28 +935,28 @@
         font-weight: bold;
         font-size: 1rem;
     }
-    .info-section
-    {
+
+    .info-section {
         padding: 30px;
         background-color: rgb(4, 18, 60);
         display: flex;
         justify-content: space-between;
         gap: 20px;
     }
-    .info-section h2
-    {
+
+    .info-section h2 {
         font-size: 250%;
         color: white;
     }
-    .info-section li
-    {
+
+    .info-section li {
         color: white;
         font-size: 140%;
         padding: 8px;
         list-style-type: none;
     }
-    .circle-icon
-    {
+
+    .circle-icon {
         display: inline-flex;
         width: 25px;
         height: 25px;
@@ -992,8 +968,8 @@
         margin-right: 10px;
         font-size: 0.8rem;
     }
-    .info-link
-    {
+
+    .info-link {
         background-color: rgb(4, 18, 60);
         color: white;
         border-color: white;
@@ -1004,21 +980,21 @@
         font-weight: bold;
         font-size: 0.9rem;
     }
-    .info-image
-    {
+
+    .info-image {
         width: 45%;
         min-height: 300px;
         background-size: cover;
         background-position: center;
     }
-    .create-holidays>h2
-    {
+
+    .create-holidays>h2 {
         text-align: center;
         margin-top: 30px;
         font-size: 2rem;
     }
-    .create-holidays>button
-    {
+
+    .create-holidays>button {
         font-size: 1rem;
         background-color: rgb(4, 18, 60);
         color: white;
@@ -1029,8 +1005,8 @@
         border: none;
         cursor: pointer;
     }
-    .subscribe
-    {
+
+    .subscribe {
         margin-top: 30px;
         padding: 30px;
         display: flex;
@@ -1042,19 +1018,19 @@
         gap: 20px;
         text-align: center;
     }
-    .subscribe h2
-    {
+
+    .subscribe h2 {
         font-size: 2rem;
     }
-    .subscribe form
-    {
+
+    .subscribe form {
         flex: 1;
         width: 100%;
         display: flex;
         gap: 10px;
     }
-    .subscribe input
-    {
+
+    .subscribe input {
         flex: 1;
         padding: 12px 15px;
         font-size: 1rem;
@@ -1062,8 +1038,8 @@
         border-radius: 5px;
         outline: none;
     }
-    .subscribe button
-    {
+
+    .subscribe button {
         padding: 12px 20px;
         font-size: 1rem;
         font-weight: bold;
@@ -1073,8 +1049,8 @@
         border-radius: 5px;
         cursor: pointer;
     }
-    .footer
-    {
+
+    .footer {
         display: flex;
         flex-direction: column;
         gap: 40px;
@@ -1083,22 +1059,22 @@
         color: #333;
         font-family: sans-serif;
     }
-    .brochure
-    {
+
+    .brochure {
         max-width: 100%;
         margin-right: 0;
         align-items: center;
         text-align: center;
     }
-    .footer-links
-    {
+
+    .footer-links {
         display: flex;
         justify-content: space-between;
         flex-wrap: wrap;
         gap: 20px;
     }
-    .bottom-footer
-    {
+
+    .bottom-footer {
         background-color: #f9f9f9;
         border-top: 1px solid #e5e5e5;
         padding: 30px 50px;
@@ -1107,28 +1083,29 @@
         font-size: 0.85rem;
         color: #666;
     }
-    .popular-destinations, .yacht-types, .Charter-Types, .company
-    {
+
+    .popular-destinations,
+    .yacht-types,
+    .Charter-Types,
+    .company {
         display: flex;
         flex-direction: column;
     }
 }
 
-@media (max-width: 768px)
-{
-    nav 
-    {
+@media (max-width: 768px) {
+    nav {
         flex-direction: column;
-        align-items: flex-start; 
+        align-items: flex-start;
         padding: 20px;
-        position: relative; 
+        position: relative;
     }
-    .hamburger 
-    {
+
+    .hamburger {
         display: block;
         position: absolute;
-        top: 25px;   
-        right: 30px; 
+        top: 25px;
+        right: 30px;
         font-size: 1.8rem;
         cursor: pointer;
         color: white;
@@ -1136,8 +1113,8 @@
         padding: 5px;
         border-radius: 5px;
     }
-    .nav-links 
-    {
+
+    .nav-links {
         display: none;
         width: 100%;
         flex-direction: column;
@@ -1148,24 +1125,24 @@
         list-style: none;
         background-color: rgb(4, 18, 60);
     }
-    .nav-links.active 
-    {
+
+    .nav-links.active {
         display: flex;
     }
-    .nav-links li a 
-    {
+
+    .nav-links li a {
         text-decoration: none;
         color: white;
         font-weight: normal;
         font-size: 1.2rem;
         display: block;
     }
-    .nav-links li a:hover 
-    {
+
+    .nav-links li a:hover {
         color: #FFD700;
     }
-    .nav-btn
-    {
+
+    .nav-btn {
         color: white;
         padding: 10px;
         background-color: rgb(4, 18, 60);
@@ -1175,19 +1152,19 @@
         font-size: 1.2rem;
         margin-top: 20px;
     }
-    h1
-    {
+
+    h1 {
         font-size: 2rem;
         text-align: center;
     }
-    .hero-content>p
-    {
+
+    .hero-content>p {
         margin-top: 15px;
         font-size: 1.1rem;
         text-align: center;
     }
-    .hero-content a
-    {
+
+    .hero-content a {
         font-size: 1.1rem;
         text-decoration: none;
         color: white;
@@ -1197,8 +1174,8 @@
         font-weight: bold;
         margin-bottom: 20px;
     }
-    .hero-content
-    {
+
+    .hero-content {
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -1209,15 +1186,15 @@
         color: white;
         text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
     }
-    .search-bar
-    {
+
+    .search-bar {
         display: flex;
         align-items: center;
         width: 100%;
         justify-content: center;
     }
-    .search-form
-    {
+
+    .search-form {
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -1228,8 +1205,8 @@
         width: 80%;
         align-items: stretch;
     }
-    .search-form input
-    {
+
+    .search-form input {
         border: 1px solid #ddd;
         border-radius: 5px;
         padding: 10px;
@@ -1237,8 +1214,8 @@
         font-size: 1rem;
         width: 100%;
     }
-    .search-btn
-    {
+
+    .search-btn {
         width: 100%;
         height: 50px;
         border: none;
@@ -1249,40 +1226,40 @@
         cursor: pointer;
         margin-top: 10px;
     }
-    .search-container h3
-    {
+
+    .search-container h3 {
         text-align: center;
         font-size: 1.8rem;
         margin-bottom: 10px;
         padding: 30px 10px;
     }
-    .search-container
-    {
+
+    .search-container {
         display: flex;
         flex-direction: column;
         align-items: center;
     }
-    #destinations
-    {
+
+    #destinations {
         padding: 20px;
         margin-top: 30px;
     }
-    #destinations h2
-    {
+
+    #destinations h2 {
         text-align: center;
         font-size: 1.8rem;
         margin-bottom: 30px;
         margin-top: 20px;
     }
-    .grid-container
-    {
+
+    .grid-container {
         display: grid;
         grid-template-columns: 1fr;
         gap: 20px;
         padding: 10px;
     }
-    .grid-item
-    {
+
+    .grid-item {
         position: relative;
         height: 250px;
         background-size: cover;
@@ -1291,19 +1268,20 @@
         overflow: hidden;
         cursor: pointer;
     }
-    .grid-text
-    {
+
+    .grid-text {
         position: absolute;
         bottom: 15px;
         left: 15px;
+        right: 15px;
         color: white;
         background-color: rgba(0, 0, 0, 0.137);
         padding: 10px;
         border-radius: 5px;
         text-align: center;
     }
-    .grid-text a
-    {
+
+    .grid-text a {
         text-decoration: none;
         color: white;
         font-weight: bold;
@@ -1312,8 +1290,8 @@
         border-radius: 5px;
         font-size: 0.9rem;
     }
-    #destinations button
-    {
+
+    #destinations button {
         background-color: white;
         color: rgb(0, 0, 0);
         padding: 12px 25px;
@@ -1326,20 +1304,20 @@
         font-size: 1rem;
         border: 1px solid #ccc;
     }
-    #types
-    {
+
+    #types {
         padding: 20px;
         margin-top: 30px;
     }
-    .cards-container
-    {
+
+    .cards-container {
         display: flex;
         flex-direction: column;
         padding: 10px;
         gap: 30px;
     }
-    .card
-    {
+
+    .card {
         position: relative;
         width: 100%;
         height: 350px;
@@ -1351,8 +1329,8 @@
         background-size: cover;
         background-position: center;
     }
-    .card-content
-    {
+
+    .card-content {
         position: absolute;
         bottom: 15px;
         left: 15px;
@@ -1363,14 +1341,14 @@
         border-radius: 5px;
         text-align: center;
     }
-    .card-content h3
-    {
+
+    .card-content h3 {
         margin-top: 0;
         margin-bottom: 8px;
         font-size: 1.3rem;
     }
-    .card-content a
-    {
+
+    .card-content a {
         color: #FFD700;
         text-decoration: none;
         font-weight: bold;
@@ -1379,27 +1357,27 @@
         border-radius: 5px;
         font-size: 0.9rem;
     }
-    .card-image
-    {
+
+    .card-image {
         padding: 0;
         width: 100%;
         height: 100%;
         background-size: cover;
         background-position: center;
     }
-    #types>p
-    {
+
+    #types>p {
         text-align: center;
         font-size: 1.1rem;
         margin-bottom: 20px;
     }
-    #types>h2
-    {
+
+    #types>h2 {
         font-size: 1.8rem;
         text-align: center;
     }
-    #types>button
-    {
+
+    #types>button {
         background-color: white;
         color: rgb(0, 0, 0);
         padding: 12px 25px;
@@ -1412,30 +1390,30 @@
         font-size: 1rem;
         border: 1px solid #ccc;
     }
-    .info-section
-    {
+
+    .info-section {
         padding: 30px 20px;
         background-color: rgb(4, 18, 60);
         display: flex;
         flex-direction: column;
         gap: 30px;
     }
-    .info-section h2
-    {
+
+    .info-section h2 {
         font-size: 2rem;
         color: white;
         text-align: center;
         margin-bottom: 20px;
     }
-    .info-section li
-    {
+
+    .info-section li {
         color: white;
         font-size: 1.1rem;
         padding: 8px;
         list-style-type: none;
     }
-    .circle-icon
-    {
+
+    .circle-icon {
         display: inline-flex;
         width: 25px;
         height: 25px;
@@ -1447,8 +1425,8 @@
         margin-right: 10px;
         font-size: 0.8rem;
     }
-    .info-link
-    {
+
+    .info-link {
         background-color: rgb(4, 18, 60);
         color: white;
         border-color: white;
@@ -1462,22 +1440,22 @@
         display: block;
         text-align: center;
     }
-    .info-image
-    {
+
+    .info-image {
         width: 100%;
         min-height: 250px;
         background-size: cover;
         background-position: center;
     }
-    .create-holidays>h2
-    {
+
+    .create-holidays>h2 {
         text-align: center;
         margin-top: 30px;
         font-size: 1.8rem;
         padding: 0 10px;
     }
-    .create-holidays>button
-    {
+
+    .create-holidays>button {
         font-size: 1rem;
         background-color: rgb(4, 18, 60);
         color: white;
@@ -1490,8 +1468,8 @@
         border: none;
         cursor: pointer;
     }
-    .subscribe
-    {
+
+    .subscribe {
         margin-top: 30px;
         padding: 40px 20px;
         display: flex;
@@ -1502,20 +1480,20 @@
         gap: 20px;
         text-align: center;
     }
-    .subscribe h2
-    {
+
+    .subscribe h2 {
         font-size: 1.8rem;
     }
-    .subscribe form
-    {
+
+    .subscribe form {
         flex: 1;
         width: 100%;
         display: flex;
         flex-direction: column;
         gap: 15px;
     }
-    .subscribe input
-    {
+
+    .subscribe input {
         flex: 1;
         padding: 15px;
         font-size: 1rem;
@@ -1523,8 +1501,8 @@
         border-radius: 5px;
         outline: none;
     }
-    .subscribe button
-    {
+
+    .subscribe button {
         padding: 15px;
         font-size: 1rem;
         font-weight: bold;
@@ -1535,8 +1513,8 @@
         cursor: pointer;
         width: 100%;
     }
-    .footer
-    {
+
+    .footer {
         display: flex;
         flex-direction: column;
         gap: 30px;
@@ -1545,26 +1523,26 @@
         color: #333;
         font-family: sans-serif;
     }
-    .brochure
-    {
+
+    .brochure {
         max-width: 100%;
         margin-right: 0;
         align-items: center;
         text-align: center;
     }
-    .footer-logo
-    {
+
+    .footer-logo {
         margin: 0 auto 20px auto;
     }
-    .footer-links
-    {
+
+    .footer-links {
         display: flex;
         flex-direction: column;
         gap: 30px;
         text-align: center;
     }
-    .bottom-footer
-    {
+
+    .bottom-footer {
         background-color: #f9f9f9;
         border-top: 1px solid #e5e5e5;
         padding: 30px 20px;
@@ -1576,13 +1554,16 @@
         color: #666;
         text-align: center;
     }
-    .popular-destinations, .yacht-types, .Charter-Types, .company
-    {
+
+    .popular-destinations,
+    .yacht-types,
+    .Charter-Types,
+    .company {
         display: flex;
         flex-direction: column;
     }
-    .link-set a
-    {
+
+    .link-set a {
         text-decoration: none;
         color: rgb(4, 18, 60);
     }
