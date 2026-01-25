@@ -1,14 +1,14 @@
-@media (min-width: 1281px)
+@media (min-width: 1281px) /*Desktop version*/
 {
     .hamburger
     {
-        display: none;
+        display: none; /*Hamburger icon is not visible in desktop and tab version*/
     }
 
     nav
     {
         display: flex;
-        flex-direction: row;
+        flex-direction: row;   /*Looks like task bar*/
         justify-content: space-between;
         padding: 20px 100px;
         color: white;
@@ -622,7 +622,7 @@
         flex-direction: column;
     }
 }
-
+/*Tablet Version*/
 @media (min-width: 769px) and (max-width: 1280px)
 {
     .hamburger
@@ -790,10 +790,6 @@
         display: flex;
         flex-direction: column;
     }
-}
-
-@media (min-width: 769px) and (max-width: 1280px)
-{
     nav
     {
         display: flex;
@@ -1290,7 +1286,7 @@
         flex-direction: column;
     }
 }
-
+/*Mobile Version*/
 @media (max-width: 768px)
 {
     nav
@@ -1317,7 +1313,7 @@
 
     .nav-links
     {
-        display: none;
+        display: none; /*Not active until the hamburger icon is clicked*/
         width: 100%;
         flex-direction: column;
         gap: 20px;
@@ -1330,7 +1326,7 @@
 
     .nav-links.active
     {
-        display: flex;
+        display: flex; /*Activate when the hamburger icon is clicked*/
     }
 
     .nav-links li a
